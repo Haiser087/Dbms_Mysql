@@ -1,0 +1,47 @@
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup and temporary files
+*.bak
+*.backup
+*.tmp
+*.temp
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sensitive information
+*.env
+.env.local
+config/credentials.json
+
+# Database credentials
+.my.cnf
+db_config.ini
+
+# Log files
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node modules (if using Node.js tools)
+node_modules/
+
+# Build artifacts
+dist/
+build/
